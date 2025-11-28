@@ -26,8 +26,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://www.frontendmentor.io/solutions/product-preview-card-component-AQLWdHF0JW)
-- Live Site URL: [Add live site URL here](https://lackevil.github.io/product-preview-card-component-main/)
+- Solution URL: [solution](https://www.frontendmentor.io/solutions/product-preview-card-component-AQLWdHF0JW)
+- Live Site URL: [live](https://lackevil.github.io/product-preview-card-component-main/)
 
 ### Built with
 
